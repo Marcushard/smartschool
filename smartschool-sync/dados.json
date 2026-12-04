@@ -1,67 +1,238 @@
 {
-  "atualizadoEm": "2026-12-03T21:55:38.134Z",
-  "atividades": [],
+  "atualizadoEm": "2026-12-04T11:23:46.401Z",
+  "atividades": [
+    {
+      "id": "ativ-177292",
+      "codigo": "177292",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Ciencias",
+      "disciplina": "Ciencias",
+      "dataISO": "2026-11-30",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar páginas 162 e 163 no caderno."
+    },
+    {
+      "id": "ativ-177365",
+      "codigo": "177365",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Lingua Portuguesa",
+      "disciplina": "Lingua Portuguesa",
+      "dataISO": "2026-11-26",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar a leitura da pg 339."
+    },
+    {
+      "id": "ativ-177368",
+      "codigo": "177368",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-26",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Digital",
+      "trabalho": "Não",
+      "conteudo": "Tem Matific"
+    },
+    {
+      "id": "ativ-177338",
+      "codigo": "177338",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-25",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Caderno",
+      "trabalho": "Não",
+      "conteudo": "https://docs.google.com/document/d/1jiMNTuHmwZfh-nBFI4tUN7tJe6Fyr0JOgKsBH7H2VzY/edit?usp=sharing\n\nTem Matific"
+    },
+    {
+      "id": "ativ-177113",
+      "codigo": "177113",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Historia",
+      "disciplina": "Historia",
+      "dataISO": "2026-11-24",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pgs 152 e 153."
+    },
+    {
+      "id": "ativ-177289",
+      "codigo": "177289",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-24",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar páginas 347 e 348. Tem Matific."
+    },
+    {
+      "id": "ativ-177056",
+      "codigo": "177056",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Ciencias",
+      "disciplina": "Ciencias",
+      "dataISO": "2026-11-23",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pg 158."
+    },
+    {
+      "id": "ativ-177162",
+      "codigo": "177162",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-19",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pgs 336 e 337 + Matific."
+    },
+    {
+      "id": "ativ-177159",
+      "codigo": "177159",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Lingua Portuguesa",
+      "disciplina": "Lingua Portuguesa",
+      "dataISO": "2026-11-19",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pgs 332 e 333.\n\nDesafio do Leitor de Novembro"
+    },
+    {
+      "id": "ativ-176850",
+      "codigo": "176850",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-18",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Segue material de matemática para estudar para prova.\n\nTem Matific."
+    }
+  ],
   "avaliacoes": [],
   "comunicados": [
     {
-      "id": "com-0ea607b70301b170",
+      "id": "com-5e91a5aa351331c1",
       "tipo": "comunicado",
       "titulo": "Premiação Desafio do Leitor 2° ano ao 4°ano EF - 2026",
-      "dataISO": null
+      "dataISO": "2026-12-01"
     },
     {
-      "id": "com-2e22fb43ca109198",
+      "id": "com-21f2a2aeee3810d1",
       "tipo": "comunicado",
       "titulo": "Festinha de encerramento - 4° e 5°ano EF ( MANHÃ) 2026",
-      "dataISO": null
+      "dataISO": "2026-11-30"
     },
     {
-      "id": "com-9eba528042155a3d",
+      "id": "com-ed86a01c369daa65",
       "tipo": "comunicado",
       "titulo": "Informação sobre os livros – Lista de Material",
-      "dataISO": null
+      "dataISO": "2026-11-24"
     },
     {
-      "id": "com-4c085b53d07da6e0",
+      "id": "com-2c1d6ae7b8936d0b",
       "tipo": "comunicado",
       "titulo": "Encerramento do Ano Letivo e Entrega de Materiais - 4°ano e 5°ano (2026)",
-      "dataISO": null
+      "dataISO": "2026-11-23"
     },
     {
-      "id": "com-ded07e7692642f5c",
+      "id": "com-68382cca654777fe",
       "tipo": "comunicado",
       "titulo": "Feriado Consciência Negra - Ed. Infantil ao Ensino médio 2026",
-      "dataISO": null
+      "dataISO": "2026-11-19"
     },
     {
-      "id": "com-b9f8e6fd24821b8a",
+      "id": "com-367f8df95a1c7a64",
       "tipo": "comunicado",
       "titulo": "Encerramento dos treinamentos de quadra - 2026",
-      "dataISO": null
+      "dataISO": "2026-11-19"
     },
     {
-      "id": "com-4aee52d123e18a7a",
+      "id": "com-c54054148a265c5f",
       "tipo": "comunicado",
       "titulo": "Retorno da maquete 4º ano - 2026",
-      "dataISO": null
+      "dataISO": "2026-11-16"
     },
     {
-      "id": "com-06c15f4ab142dacf",
+      "id": "com-0f6df06a4e06dddf",
       "tipo": "comunicado",
       "titulo": "Informação trânsito Mostra Cultural 2026",
-      "dataISO": null
+      "dataISO": "2026-11-13"
     },
     {
-      "id": "com-1da23e299b0c1f2c",
+      "id": "com-fe3df2e1717a5ba9",
       "tipo": "comunicado",
       "titulo": "BAZAR DE NATAL SOLIDÁRIO – MOSTRA CULTURAL",
-      "dataISO": null
+      "dataISO": "2026-11-11"
     },
     {
-      "id": "com-f46f9e4a220ac117",
+      "id": "com-3434049f8c7dbb2f",
       "tipo": "comunicado",
       "titulo": "Mostra Cultural 4ºs anos - horários / 2026",
-      "dataISO": null
+      "dataISO": "2026-11-09"
     }
   ]
 }
