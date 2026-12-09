@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T22:11:17.657Z",
+  "atualizadoEm": "2026-12-09T07:24:20.460Z",
   "atividades": [
     {
       "id": "ativ-177292",
@@ -70,23 +70,6 @@
       "conteudo": "https://docs.google.com/document/d/1jiMNTuHmwZfh-nBFI4tUN7tJe6Fyr0JOgKsBH7H2VzY/edit?usp=sharing\n\nTem Matific"
     },
     {
-      "id": "ativ-177289",
-      "codigo": "177289",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Matematica",
-      "disciplina": "Matematica",
-      "dataISO": "2026-11-24",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar páginas 347 e 348. Tem Matific."
-    },
-    {
       "id": "ativ-177113",
       "codigo": "177113",
       "tipo": "atividade",
@@ -102,6 +85,23 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar pgs 152 e 153."
+    },
+    {
+      "id": "ativ-177289",
+      "codigo": "177289",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-24",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar páginas 347 e 348. Tem Matific."
     },
     {
       "id": "ativ-177056",
@@ -121,23 +121,6 @@
       "conteudo": "Realizar pg 158."
     },
     {
-      "id": "ativ-177162",
-      "codigo": "177162",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Matematica",
-      "disciplina": "Matematica",
-      "dataISO": "2026-11-19",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar pgs 336 e 337 + Matific."
-    },
-    {
       "id": "ativ-177159",
       "codigo": "177159",
       "tipo": "atividade",
@@ -153,6 +136,23 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar pgs 332 e 333.\n\nDesafio do Leitor de Novembro"
+    },
+    {
+      "id": "ativ-177162",
+      "codigo": "177162",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-19",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pgs 336 e 337 + Matific."
     },
     {
       "id": "ativ-176850",
