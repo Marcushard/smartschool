@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T07:24:20.460Z",
+  "atualizadoEm": "2026-12-10T01:14:02.467Z",
   "atividades": [
     {
       "id": "ativ-177292",
@@ -121,23 +121,6 @@
       "conteudo": "Realizar pg 158."
     },
     {
-      "id": "ativ-177159",
-      "codigo": "177159",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Lingua Portuguesa",
-      "disciplina": "Lingua Portuguesa",
-      "dataISO": "2026-11-19",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar pgs 332 e 333.\n\nDesafio do Leitor de Novembro"
-    },
-    {
       "id": "ativ-177162",
       "codigo": "177162",
       "tipo": "atividade",
@@ -153,6 +136,23 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar pgs 336 e 337 + Matific."
+    },
+    {
+      "id": "ativ-177159",
+      "codigo": "177159",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Lingua Portuguesa",
+      "disciplina": "Lingua Portuguesa",
+      "dataISO": "2026-11-19",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Livro",
+      "trabalho": "Não",
+      "conteudo": "Realizar pgs 332 e 333.\n\nDesafio do Leitor de Novembro"
     },
     {
       "id": "ativ-176850",
