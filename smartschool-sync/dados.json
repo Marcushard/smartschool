@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T02:59:32.739Z",
+  "atualizadoEm": "2026-12-24T17:30:42.781Z",
   "atividades": [
     {
       "id": "ativ-177292",
@@ -19,23 +19,6 @@
       "conteudo": "Realizar páginas 162 e 163 no caderno."
     },
     {
-      "id": "ativ-177368",
-      "codigo": "177368",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Matematica",
-      "disciplina": "Matematica",
-      "dataISO": "2026-11-26",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Digital",
-      "trabalho": "Não",
-      "conteudo": "Tem Matific"
-    },
-    {
       "id": "ativ-177365",
       "codigo": "177365",
       "tipo": "atividade",
@@ -51,6 +34,23 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar a leitura da pg 339."
+    },
+    {
+      "id": "ativ-177368",
+      "codigo": "177368",
+      "tipo": "atividade",
+      "titulo": "Entrega de atividade: Matematica",
+      "disciplina": "Matematica",
+      "dataISO": "2026-11-26",
+      "lembretesMinutosAntes": [
+        1440
+      ],
+      "realizada": false,
+      "situacao": "Padrão",
+      "professor": "Daniela Messora Barranco",
+      "tipoEntrega": "Digital",
+      "trabalho": "Não",
+      "conteudo": "Tem Matific"
     },
     {
       "id": "ativ-177338",
@@ -102,23 +102,6 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar páginas 347 e 348. Tem Matific."
-    },
-    {
-      "id": "ativ-177056",
-      "codigo": "177056",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Ciencias",
-      "disciplina": "Ciencias",
-      "dataISO": "2026-11-23",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar pg 158."
     }
   ],
   "avaliacoes": [],
