@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T02:09:50.368Z",
+  "atualizadoEm": "2026-12-27T17:13:38.400Z",
   "atividades": [
     {
       "id": "ativ-177292",
@@ -17,40 +17,6 @@
       "tipoEntrega": "Livro",
       "trabalho": "Não",
       "conteudo": "Realizar páginas 162 e 163 no caderno."
-    },
-    {
-      "id": "ativ-177365",
-      "codigo": "177365",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Lingua Portuguesa",
-      "disciplina": "Lingua Portuguesa",
-      "dataISO": "2026-11-26",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar a leitura da pg 339."
-    },
-    {
-      "id": "ativ-177368",
-      "codigo": "177368",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Matematica",
-      "disciplina": "Matematica",
-      "dataISO": "2026-11-26",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Digital",
-      "trabalho": "Não",
-      "conteudo": "Tem Matific"
     }
   ],
   "avaliacoes": [],
