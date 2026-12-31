@@ -1,24 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T18:13:10.876Z",
-  "atividades": [
-    {
-      "id": "ativ-177292",
-      "codigo": "177292",
-      "tipo": "atividade",
-      "titulo": "Entrega de atividade: Ciencias",
-      "disciplina": "Ciencias",
-      "dataISO": "2026-11-30",
-      "lembretesMinutosAntes": [
-        1440
-      ],
-      "realizada": false,
-      "situacao": "Padrão",
-      "professor": "Daniela Messora Barranco",
-      "tipoEntrega": "Livro",
-      "trabalho": "Não",
-      "conteudo": "Realizar páginas 162 e 163 no caderno."
-    }
-  ],
+  "atualizadoEm": "2026-12-31T03:20:55.005Z",
+  "atividades": [],
   "avaliacoes": [],
   "comunicados": [
     {
